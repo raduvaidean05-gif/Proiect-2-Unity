@@ -1,0 +1,4 @@
+SCOPUL PROIECTULUI
+
+Scopul proiectului este dezvoltarea unui joc 2D folosind Unity, in care sa fie aplicate concepte fundamentale de programare si interactiune cu un utilizator, cu sprijinul unui asistent AI (ChatGPT / Copilot). Proiectul urmareste implementarea unui gameplay functional, in care jucatorul controleaza un personaj ce poate sa se deplaseze, sa sara, sa colecteze power-up-uri si sa evite obstacole periculoase. Jocul include mecanici precum miscare bazata pe Rigidbody2D, verificarea contactului cu solul, coliziuni de tip trigger, precum si gestionarea starilor de Game Over și Win. De asemenea, proiectul pune accent pe organizarea codului in scripturi separate, utilizarea interfetei grafice (UI) pentru meniuri si ecrane informative, implementarea sunetelor si gestionarea pauzei jocului.
+
