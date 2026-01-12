@@ -1,0 +1,51 @@
+COMMIT 1 - Setup proiect
+
+Prompt:
+Configureaza un proiect Unity 2D cu o scena de baza si o structura de foldere necesara dezvoltarii acestuia;
+
+COMMIT 2 -Miscare Player
+
+Prompt:
+Scrie un script C# pentru Unity 2D care permite miscarea jucatorului stanga dreapta cu A/D sau sageti folosind Rigidbody2D;
+
+COMMIT 3 - Jump + GroundCheck
+
+Prompt:
+Adauga saritura jucatorului cu space si sa aiba verificare de sol prin OverlapCircle si LayerMask;
+
+COMMIT 4 - Camera Follow
+
+Prompt:
+Creeaza un script CameraFollow2D care urmareste miscarea jucatorului;
+
+COMMIT 5 - Coin ca power-up
+
+Prompt:
+Creeaza un coin care are ca functie power-up , marind viteza jucatorului si se dezactiveaza dupa colectare;
+
+COMMIT 6 - Hazard + Moarte
+
+Prompt:
+Creeaza un obiect Hazard care omoara jucatorul la contact si declanseaza un panel de GameOver;
+
+COMMIT 7 - Game Over UI
+
+Prompt: Implementeaza un ecran GameOver cu buton de restart care reincarca scena;
+
+
+COMMIT 8 - Pause menu
+
+Prompt:
+Adauga un meniu de pauza cu tasta ESC, care opreste jucatorul si ofera optiuni de Resume, Restart, Quit;
+
+COMMIT 9 - Sunete
+
+Prompt:
+Adauga un AudioManager global care integreaza sunete pentru jump, power-up, moarte si interactiuni UI;
+
+COMMIT 10 - Trophy + Panel cu YOU WIN !
+
+Prompt:
+Adauga un obiect galben numit Trophy la finalul nivelului care declanseaza starea de You WIN si afiseaza un ecran de castig cu buton restart;
+
+
